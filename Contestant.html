@@ -263,6 +263,7 @@
             const p = document.getElementById("popupMessage");
             p.innerText = msg;
             p.style.backgroundColor = isError ? "red" : "orange";
+            p.style.color = isError ? "white" : "black";
             p.style.opacity = "1";
             p.style.top = "50px";
             setTimeout(() => {
