@@ -152,8 +152,8 @@
             top: 20px;
             left: 50%;
             transform: translateX(-50%);
-            background-color: red;
-            color: white;
+            background-color: orange;
+            color: black;
             padding: 15px 30px;
             border-radius: 5px;
             opacity: 0;
@@ -262,8 +262,8 @@
         function showPopup(msg, isError = false) {
             const p = document.getElementById("popupMessage");
             p.innerText = msg;
-            p.style.backgroundColor = isError ? "red" : "orange";
-            p.style.color = isError ? "white" : "black";
+            p.style.backgroundColor = isError ? "orange" : "orange";
+            p.style.color = isError ? "black" : "black";
             p.style.opacity = "1";
             p.style.top = "50px";
             setTimeout(() => {
